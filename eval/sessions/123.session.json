@@ -1,0 +1,1911 @@
+{
+  "id": "f2b55713-2ca6-4e47-9f23-604ee25676d7",
+  "appName": "nexa_service",
+  "userId": "user",
+  "state": {
+    "customer_profile": {
+      "account_number": "428765091",
+      "customer_id": "123",
+      "customer_first_name": "Satoshi",
+      "customer_last_name": "Nakamoto",
+      "email": "Satoshi.Nakamoto@example.com",
+      "phone_number": "+1-702-555-1212",
+      "customer_start_date": "2023-06-10",
+      "years_as_customer": 3,
+      "billing_address": {
+        "street": "123 Main St",
+        "city": "Anytown",
+        "state": "CA",
+        "zip": "12345"
+      },
+      "purchase_history": [
+        {
+          "date": "2024-03-05",
+          "items": [
+            {
+              "service_id": "childcare-606",
+              "name": "Montessori-Inspired Learning Care",
+              "price": 23.0
+            },
+            {
+              "service_id": "cleaning-808",
+              "name": "Standard Home Cleaning",
+              "price": 25.0
+            }
+          ],
+          "total_amount": 121.0
+        },
+        {
+          "date": "2024-07-12",
+          "items": [
+            {
+              "service_id": "childcare-707",
+              "name": "Emergency Drop-In Childcare Service",
+              "price": 26.5
+            },
+            {
+              "service_id": "cleaning-909",
+              "name": "Deep Cleaning & Sanitation",
+              "price": 23.0
+            }
+          ],
+          "total_amount": 95.5
+        },
+        {
+          "date": "2024-01-20",
+          "items": [
+            {
+              "service_id": "massage-1010",
+              "name": "Full Body Relaxation Massage",
+              "price": 30.0
+            },
+            {
+              "service_id": "cleaning-909",
+              "name": "Deep Cleaning & Sanitation",
+              "price": 23.25
+            }
+          ],
+          "total_amount": 113.25
+        }
+      ],
+      "loyalty_points": 133,
+      "preferred_professional": "jhon duo",
+      "communication_preferences": {
+        "email": true,
+        "sms": false,
+        "push_notifications": true
+      },
+      "home_profile": {
+        "type": "home",
+        "surface": 180,
+        "location": "123 Main St",
+        "classification": "villa",
+        "interests": [
+          "cleaning",
+          "babysiting"
+        ]
+      },
+      "scheduled_appointments": {}
+    },
+    "timer_start": 1764533436.2406971,
+    "request_count": 4
+  },
+  "events": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "hi there"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-98f57c33-eafe-412f-b08c-2c112eebe89b",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "4ce19613-d830-4222-a85b-d50bf62d3fec",
+      "timestamp": 1764532676.533884
+    },
+    {
+      "invocationId": "e-98f57c33-eafe-412f-b08c-2c112eebe89b",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {
+          "customer_profile": {
+            "account_number": "428765091",
+            "customer_id": "123",
+            "customer_first_name": "Satoshi",
+            "customer_last_name": "Nakamoto",
+            "email": "Satoshi.Nakamoto@example.com",
+            "phone_number": "+1-702-555-1212",
+            "customer_start_date": "2023-06-10",
+            "years_as_customer": 3,
+            "billing_address": {
+              "street": "123 Main St",
+              "city": "Anytown",
+              "state": "CA",
+              "zip": "12345"
+            },
+            "purchase_history": [
+              {
+                "date": "2024-03-05",
+                "items": [
+                  {
+                    "service_id": "childcare-606",
+                    "name": "Montessori-Inspired Learning Care",
+                    "price": 23.0
+                  },
+                  {
+                    "service_id": "cleaning-808",
+                    "name": "Standard Home Cleaning",
+                    "price": 25.0
+                  }
+                ],
+                "total_amount": 121.0
+              },
+              {
+                "date": "2024-07-12",
+                "items": [
+                  {
+                    "service_id": "childcare-707",
+                    "name": "Emergency Drop-In Childcare Service",
+                    "price": 26.5
+                  },
+                  {
+                    "service_id": "cleaning-909",
+                    "name": "Deep Cleaning & Sanitation",
+                    "price": 23.0
+                  }
+                ],
+                "total_amount": 95.5
+              },
+              {
+                "date": "2024-01-20",
+                "items": [
+                  {
+                    "service_id": "massage-1010",
+                    "name": "Full Body Relaxation Massage",
+                    "price": 30.0
+                  },
+                  {
+                    "service_id": "cleaning-909",
+                    "name": "Deep Cleaning & Sanitation",
+                    "price": 23.25
+                  }
+                ],
+                "total_amount": 113.25
+              }
+            ],
+            "loyalty_points": 133,
+            "preferred_professional": "jhon duo",
+            "communication_preferences": {
+              "email": true,
+              "sms": false,
+              "push_notifications": true
+            },
+            "home_profile": {
+              "type": "home",
+              "surface": 180,
+              "location": "123 Main St",
+              "classification": "villa",
+              "interests": [
+                "cleaning",
+                "babysiting"
+              ]
+            },
+            "scheduled_appointments": {}
+          }
+        },
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "0ce99f0b-9f90-41e5-ad8a-bc5789ed30af",
+      "timestamp": 1764532676.533884
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "text": "Hello Satoshi! Welcome to Hivora. How can I help you today?",
+            "thoughtSignature": "CrICAXLI2nyzIOV6_RWAhOOMTOIxmoR4EetRHudY3ch0_X3dPOqMy5nE8wkVvodegja9L4GJJp15-00qMA_IkKjVouozAOFq3aVXRbGcrj1Drue5iqg4hk-tNtzvoMA0zwt07mEb8MK1iOTWq7Iuv5heVVmvmswCQ2xcsYkAVWFP4LTifHpRmY0IaH21k1xMhtsVFgC0cs7nzttN2I54sDGfqEOm6rbXrGbtbJdxE-t8lnXWdNCwRyoM231idnwuUc3QKPvgHm17mUB3xahQhKViTTO6xALfQfsLpr4ibbp2KUUWGZn5h3GkZh-u1-Gy7np0J2Aa50DmtsOR0tzC3EWa3xi8b_HqnVnkxyXPMJZhwdePM2qC3NQeTAulb2Z5qkOS-L7_7h0yqN4j-Oau2eiaYtDQ"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 16,
+        "promptTokenCount": 4135,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4135
+          }
+        ],
+        "thoughtsTokenCount": 64,
+        "totalTokenCount": 4215
+      },
+      "invocationId": "e-98f57c33-eafe-412f-b08c-2c112eebe89b",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {
+          "timer_start": 1764532676.551926,
+          "request_count": 1
+        },
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "f1676223-f71e-4c88-b6b8-c000c39aa4c2",
+      "timestamp": 1764532676.551926
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "i need a service childcare, what do you have?"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-361a9a53-b3ac-45ba-ab15-24022ae297f8",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "ece14001-8896-4c67-b61e-f41d21b5c260",
+      "timestamp": 1764532772.462827
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "adk-d802ab2b-db35-4235-93f9-27069b2cb53f",
+              "args": {
+                "service_type": "childcare",
+                "customer_id": "123"
+              },
+              "name": "get_service_recommendations"
+            },
+            "thoughtSignature": "CqgCAXLI2nymBkpSQTiKKoIZ5dXSzy88qyGGBVl62wC1UkXLWbKD4rgzbQr7ujoT0nMMclNoW8Wk-HX3dScIeAQKNoFjNquSoWAAzjrRJbF_cSBX0Td5jNIvEI-yuUYizqTKwTpw_W5ptLDh_gvIeBY_UHuLHysEur2FG86drVl4HuJoyByQrNoqsz2pgrm9VaNMe-ahutCL41USC_KqpWxM_AOopMRZnOME8AoApo9KmYdu5GRNs9viFDV4Yd8hzC0Lod8o-6L2SPfX_lhwBhp8jMnYMcRQqhNm78CZ_TBuAcHWOImoDavpW86T6mcGiOKJbxuqtj5kd1XYrlHz4a1nC_qpZ-JuhHWSY1EZniz9_YBULJbuUy64xkEsk1oZz-ukLFOCk3E4DHs="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 30,
+        "promptTokenCount": 4164,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4164
+          }
+        ],
+        "thoughtsTokenCount": 70,
+        "totalTokenCount": 4264
+      },
+      "invocationId": "e-361a9a53-b3ac-45ba-ab15-24022ae297f8",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {
+          "request_count": 2
+        },
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "longRunningToolIds": [],
+      "id": "ac83e8d9-81c3-43e8-8960-c9db121eb2c0",
+      "timestamp": 1764532772.470235
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "adk-d802ab2b-db35-4235-93f9-27069b2cb53f",
+              "name": "get_service_recommendations",
+              "response": {
+                "recommendations": [
+                  {
+                    "service_id": "childcare-101",
+                    "name": "Little Steps Daycare Program",
+                    "description": "Provides full-day supervised care for children aged 2–5, including meals, playtime, and early learning activities."
+                  },
+                  {
+                    "service_id": "childcare-404",
+                    "name": "Early Learning & Preschool Prep",
+                    "description": "Supports cognitive, emotional, and social development through structured educational activities for children aged 3–5."
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-361a9a53-b3ac-45ba-ab15-24022ae297f8",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "3b7e30ab-99db-42b4-8b41-e4770cb3ebcd",
+      "timestamp": 1764532775.294242
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "text": "We have a couple of childcare services that might interest you:\n\n*   **Little Steps Daycare Program (service_id: childcare-101):** This program provides full-day supervised care for children aged 2-5, including meals, playtime, and early learning activities.\n*   **Early Learning & Preschool Prep (service_id: childcare-404):** This service supports cognitive, emotional, and social development through structured educational activities for children aged 3-5.\n\nWould you like to know more about either of these, or perhaps add one to your cart?"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 122,
+        "promptTokenCount": 4310,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4310
+          }
+        ],
+        "totalTokenCount": 4432
+      },
+      "invocationId": "e-361a9a53-b3ac-45ba-ab15-24022ae297f8",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {
+          "request_count": 3
+        },
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "469cd48c-12ef-47ee-a261-93b7ca689df9",
+      "timestamp": 1764532775.306376
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "add one of this"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-7162efc5-50a0-49cb-9ca6-b93d8e1c2a40",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "fa67ccd9-7220-4f0a-a75f-ff7df16e05b6",
+      "timestamp": 1764532904.804069
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "text": "Which childcare service would you like to add? Please provide the name or service ID."
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 17,
+        "promptTokenCount": 4438,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4438
+          }
+        ],
+        "totalTokenCount": 4455
+      },
+      "invocationId": "e-7162efc5-50a0-49cb-9ca6-b93d8e1c2a40",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {
+          "request_count": 4
+        },
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "08d3c7e9-26d7-4baa-ba04-e62901658971",
+      "timestamp": 1764532904.804069
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "service_id: childcare-101"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-65a5e1b1-9c24-4d72-8529-84723bb03255",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "bbb06d73-e944-4820-b239-00f11d54428d",
+      "timestamp": 1764532925.416328
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "adk-a5df2465-8d87-4e49-acf3-0d3d434c2c33",
+              "args": {
+                "customer_id": "123"
+              },
+              "name": "access_cart_information"
+            },
+            "thoughtSignature": "CpkeAXLI2nxuo7uP_1ZCHUgsdL-mxquLVlatdxQ8VZ0QXj1UFsWHOOezVjRYXCQ_UTNNA9e4q4_KmM9XEvgCOMMVvdqW3LsZzP3AXp28B8ObOKehVVQh0atbMuqXKzOdzAsCqSTFHL9Pu84ds8WqU9FrnLLvlhhH9e4wEe32-rdv8M-ApezVJGwJO91rP0lmNFVTp5rW0fNQU-n_fQmOforu_CABSRVF3RDv5ZrKfVIhh_45WIAYfYCyg-3oUl4_ux15SKqRj2yB1CpgNjI8YURUsK5RPddL4KMuOuhHjnccpmkRZoJHxmsHL_oO6VMqH2_u-XuT04zX46ICbjj2i_-UXyAHTHg1qAaEgc3Yeia8RvztKctsmmb3ouY5MhJBJ4NLyE-1q58R_Ok_6JGPUt6YuI6WHZ9QuVtfQ5Hi4kPq6DbwNhu4bW2MShx3NSMhNV8DxC_DtZIXW7uPavySdy6TcilIG4f1Ld-tK6f7kaaD251HrQQ9h__ZB8Z7tVBSsTR2b7Rl79msZH7Vt0qrOUp41WM0m1EZJ381L_grY_3VVGyuRkEN9m_3GvseR8833ZW2YJ1KLg79vYUFbM8M5fcL3xXfCUAJg-O-BDEU2T2ifD5JO-fodHge15G77Uw6kEmZiyl8t-eHE87prJ0y772aHWQSbdrj5Q_Nrr5IBlqpK-wrDQUTjcqZevfasbNaTOnBU5YDjKQETohaScDwH5ZSW7hrC923NvTDAvSB_KkDlLDTafhyFlplC52MpI6mswresgDaOMKzAzF3Q-CrYmgqCzLZcOOnUrfICe0N_7f4bsBtLmJTX7xPTbr3NH-jM_S7Dy4dRkJWXa5EMl6h3p8d_xeq5D-EHIw0NBmV1wfljV-yI96XvDzp1YCnRMZObGCNrUS7DnGZad3xwEfdz4W0HhbEHedgszJlvxSzc8bLOrtGHhCq3Cpe4jOnvoZshyccdjHVgUFSfRJh1B-tyNsS5g2s_oQtiLbVXKva7sntDfR2hDVpHDDZufTkjMaEeaOpRPy_i7RQ0lsyU5GFLLUzl2yyLEkJdAQrO_zeulk-cS9_odsZsI3kZVM-pPLFWhu7igympHq8dwOqfH9kH5-HliRM9HnFVS2lAdfpzQGf8yRXZjcVj_nqjZEy4_k7lcP29vhhbic5DcZdI3rWQD-3pp6jZ3rkdhVoN1OlduuqmFlM9n9eZkxRibvx-11ifJIYlXiHmOEJhiJndA1VdP6JWZ2a_ftaM0PxVnYJIprKnuYvJdcpycX4_LTU4f7qnNbWmhdAF_UBFXuZOCs1SBPLkEypgQmHGAyvhnZJKJOOThfvTs2USU23roLms_aEZGfZm4y-7G0cArewg6aehAQMPHqxa_LLOI38cmrX2n05Dpiqdgb6s28KDgv9AGf332OooQ_l_UWxJ02aDEIRPgeSaU6ObynZMTPWZJBWQuaNe1HRdbOaqwmTH3SY-znMB_Xo-S_NwdG8v_HS5FuHFY45NIxBcoufPq5RfCzbJa6uRqaJt-JB2lFh0KY-0DpKMdi93DQ1oZ6Qn23t8R0-D3bObpaHwDMIqJbunLfDMzp8MeCvFZrXhk6K6VRQGGE3k5AYzA84lpud0TTjjUFK25MdNebi43Nf8zChZhr5d0B615z31bNuVgK-oD9vf03bUpw6276YnR3WI_y_UlELaC_z_Zx_P1blIdUieNBwLwiOc7GBo1iSXqxGxTmM_9QxinbPl9e5rXRzAtcqPGDVLelDj5LVWYU7i6taYTIdYNKIibEOFRU3WfSkYcWeLgC5Lv82aprYkM1pt3eY9uuyZ-O2CBM0_KCOgI_NmAhI0t0IDeilo_ZmpaqBexjXNgk0iLQ12Q_F7LM53zhK94VvYMZtAmNpnuWaJgvb-stRiyqKczeo5QqAFJxFqWwp9EqpIvlQ-5ZC7KIYvr_Gc98T1d30of-pwGJNIgwC95NP5jz2CZIRvCK-IZvbj27QoH3ORwjYiyvC6GzRG4luHKLI1t00VKtKvm8h4bAAQ3xREY0rNaEbAsTo8IiAWogzYqzNLk6G6qe7ewjNBbwDcPJ6-UE9F1YhIJKEnVPKE4KmPAt_qrjnETZp9kq0XbY4fdv8MfSG2gZXKfcVrQ7I1gIgRBYVpz7wwm8URS2EBWNTZbAu3SsnT3T-ctGHPBEe_5oldi1U4nlOixK30SMu77VoLwsViwEV8mwk0dcna83pkuQC3a2bs2g628CW28fL4YGncwh43TLZUtOpTVRGouke8KrDTOzhC_V2Bg9eNyXaM1A5azwpO-T_Dtvyh8rHVG1yYJDhmQXA5FoEzE5LqwmcbBTpZY1MQZzUx6IHY2k3r9zp37TCeunpkEhhlHNB8TM-xzGMNwNBZxxF5fWDvKqQnRj72cwLK8pqs38AJoW7_xHyMEJ2iJ25pgdXSPp3JMHXq8ZV63ljLIobI7BK7v1ZtkHSdIMhqyINH9srnmDEV6Wxx8ZYk9F4m_06FIZvA2pXSjxzyAwAEYGVlll3rFaCOg5Jvvwtkdy1E5_X8QXfeSRPX1bzYQqmRr_AZgjV13F8G9SeSTPTJAmMt5SOfwjfvVaDSDYwEvD1bh1-b4RkJWln6OfaCt4lLrlygSMZnAQLFM7j2R7zinR8f7xAHz-W-XXfxooGov4f2ZlBOxgrqlDJ_iPU0GG5UrQ1bV1H06LfEWpab4XDv1zKcGwKD-ObHbOj0rHND3taawPOjRrIq-8gdRcxazfu7VqxmiXxyRUO4Mad2iGTIGYCFqT0w6LnLzzeILLV6VvYxuA_WZvllLMpE_YDyqpBk7PNm9bLYcr2S_dwVAHGRwfYcJ7sTgN1IkktW3WO_O5Vk93udGVHkoTx3woGZsmsbyWJVr388WO7DRlIhSAtNhF3YL3qY-pk6jEJGSLntneAKw6n0pP8uM7DDmAailU_AfMkW6iGRraoxzb3OLCJTdtOPaj5DbBxUG_xnbEhcTXWQ30X-yAI4g-KtsavMvT7wKE7r5aE8KP3AdPfPYnfs6lBhueN1-3RwVVQSTWkmbrwm1kvEfLLZxCHS4dih3J445Qv3j-hAizOReU0xYACApq59LzL3_M1I1rWE9ZiLw9rP8b5rJidUBeVBKGGTP9jOj4b5-5sxZB_lqw1uEW6pNv6V8SsJDd1mVSiPV8UcFFD6Zeioa_tcpKer_MXqleoBufKfnnrM67p-_SOX2PKUr_LWSAzinzBh46P0bLE6lRdyzkhzyRDWtqDWbHUjrI2STsV5z7nnHwVWDqlp46DjdaOj0YyzlH3zvj_Aq4FUE6rtZgInHQpYnVqrUcwswZfMqkA6qAJ8R2Jj4ColFum4MnJRixubTL-LJr3HeCtRmWYBo1Qyr9fge0JY_fToWF0fW8ScD__5bN6t2F8rPitpe5xAk9Sv_fZXQ3oACCeqmZp9DrOXSQibK_gNCe8xQ69-r1FrKN1HNqvR9_lx-SCKBSpBzuzePXa_a7C_zla4lXkp82yXJUdbByvutcIvj2DzOS98czr1gEv1IvqvSl19V65sfbcA46FmjjC6Ppugxv4w3HCywX8tmZtLZp12b2aTinmicMYCDf5Fbotkm3l1MMnb8TEYvll72OgM90Zg4XKWF_rOjy6eASGfe9SckSTJlJ9NCp2pf8_dVfwqTHxOao-e9Zop2R5St_vxRj18vOkcfG4BvTBhsZHuQiM41GGXAUuU7X1LuV2vnjRVzRt-1N-0Xd013IqD0WuNYNtIYsiH641kgElvXr4NdslwwAMWiGyzLEudgbXCoODRCSBwW56KojGOeOGnoapt0rKUcn6nuij2NJOF8mrPjrLrlqy_2RNhku13vhD5ibn-3RHNH63cp0GV2Paz35xfVxWblQLmbOroYC6wc4yp3NTBpGzto7YSgDjAPOZxMJz0v115vQm3ehaYnfxV5sUTR3qiFUKp0t__na5dcPCR-n7_ttV7WGxDaDtVvlsvKQnu6kyJyWYrKAHVuLGVd40H0wn1gH904c7AUVq-i6lU-UVsYChYew_0hbMS9uggIyJTUouhEgTx_EVZ0DBB1ywlZ-QRl_3U10bzTaxoTkS5hsrbMnpc5ejKZG_ouZeCMR0pvC3JuYx70e3sDffBPtSH6AXSKGX37sootcvoThDq1Sta8Y42kBjzZoJuDsYvTgX6xlTWlJlKw8ru4TKEjeFah8fc2MK4rl894kLh40SN9aLCYMRmlyuThVeBOL3O3dZbDzd2cWzSaW9Vj4KRsjWAgb80nXc4iUyCru6OvEMzQAJ6oRR5cJXKN35RSGQz6km98RMVEu6L5uocJ0pIWr6P-NwhiI61taNfUxb13D8vsaC7HJqI0P10OsXXvFMkmyQVsTFeNJfUMcHfzcWhyqLX26XVvT8HTEtUELlo2ttbkTKD1OtKRITL-wdp1c6kyYjcu7FDlNmG0ihI1CH81hxIKE3F4WIGxiYgFBqRCf1vKBQJVJlaqA1vwDwc-8F020zDPHPiCnDkLUwm0STOzTm3aaf3OMBSwx0dMuoC_x_qGgiP5gC-bjmfX8dONVx03n68D_Qnin_LU3OK4voCzBEjIGQUpIqOGv1AlL9q4xaqotNwzeq-GK9wb8jSy2O6pQWQPeIx2qzIxPTrMSgkAeyEmi4jZRaDVVhyL4thqIQ-yLS3G3wJJYRZ1yXJBvFHfDz9que7TuUTttiAdw6jjHa__gbIOG9937YL1BNSPxgFF65mD3A7lufLAWlJXH5Gc1yhaPMG7yO6nxqudX6uYkb3wnkPqrSckQqLK05nkjtcfemolpbto4cUYZj6NVy7lZ42Yto6-IEt9hlHOQ2sOikq3YlHDx8AtBxjVnD8HYC9gmEQxR-PeLWMrZEsxYimNlfy-XrSMvinnweNAmI_mXBoCol9QZYxUHoSpkekO3P3q1siDD1x15PeDzu0FY0lq-drltqjpuT6-T5FZbQenxX_XPnaRlCHUCYJHkdzcdYWc9GeQivGR8fBWG3ru4qJGDaxap7AqxWutEwpFXcC8bCNaro6RI0DOoDfmGcpbWGmW9GY3FJGJIqAPkAZtpEqsLo13sir29KxY5vHpmeJvm5SMaCtCk6UC919lrzG7V0_MP8bpWnqh4kn-n2GZ6xa1GV1V0Rn7Heu3TohadQZXsJiPSY-Je0sivlSw=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 21,
+        "promptTokenCount": 4466,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4466
+          }
+        ],
+        "thoughtsTokenCount": 985,
+        "totalTokenCount": 5472
+      },
+      "invocationId": "e-65a5e1b1-9c24-4d72-8529-84723bb03255",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {
+          "request_count": 5
+        },
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "longRunningToolIds": [],
+      "id": "0db368d9-f113-4b3a-9c5e-a1511ce75762",
+      "timestamp": 1764532925.416328
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "adk-a5df2465-8d87-4e49-acf3-0d3d434c2c33",
+              "name": "access_cart_information",
+              "response": {
+                "items": [
+                  {
+                    "service_id": "cleaning-123",
+                    "name": "Housekeeping at home",
+                    "price": 26.9,
+                    "duration": 3
+                  },
+                  {
+                    "service_id": "child-456",
+                    "name": "In-home childcare",
+                    "price": 29,
+                    "duration": 2
+                  }
+                ],
+                "subtotal": 138.7
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-65a5e1b1-9c24-4d72-8529-84723bb03255",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "5141eaea-d0c3-4fa0-85f1-5484a508ab37",
+      "timestamp": 1764532932.200317
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "text": "I see you have \"Housekeeping at home\" and \"In-home childcare\" in your cart.\n\nTo add \"Little Steps Daycare Program\" (childcare-101) to your cart, I need to know its price and duration. Could you please provide that information?"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 59,
+        "promptTokenCount": 4583,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4583
+          }
+        ],
+        "totalTokenCount": 4642
+      },
+      "invocationId": "e-65a5e1b1-9c24-4d72-8529-84723bb03255",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {
+          "request_count": 6
+        },
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "66405ec6-ec62-4c31-9f1d-0c8658b08ef2",
+      "timestamp": 1764532932.212778
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "$23 for 2h"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-a5272ebd-7aa5-4f6a-8ba3-a6fe1b107a96",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "48b28ece-98a6-4760-8760-bf688ba01545",
+      "timestamp": 1764533018.098762
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "adk-e7b9010a-dfef-421d-a7f9-8ffd4f2eca6e",
+              "args": {
+                "items_to_add": [
+                  {
+                    "service_id": "childcare-101",
+                    "duration": 2,
+                    "price": 23
+                  }
+                ],
+                "customer_id": "123",
+                "items_to_remove": []
+              },
+              "name": "modify_cart"
+            },
+            "thoughtSignature": "CosEAXLI2nyhX580Szvmd6dwZ_3tk73BAxDsvii0Q2RD6YCFFHEPLSKvPSXeGrKyO1rCATgIRkIzvFGuPxt4vgJ0GOJiVulyq5fQX3KPvU8-wNwJUuvH-_0LX98womt8dodSJTd161kYoKGE3Qd_-2xMddhaqMeUxX1nezcLc40K9G9CgZ_xOsOU17mE7QAoTCPjLlsjpUFz6ZkST25SXOscfitI6nuZyoBNaVt7Qhyuc2kU6BfNmkbjKDtbzpnqDokpexMWLmLReD2VoeTQvDPKxSp3IC-egeZ_CIKtGmsWi7vpeKQCW1Est-doH7eARTbU5EeWDdJKLJkHd7znLJVfAwSRufWLYyYo5485EttUrRJEqT07fZXYG64qVDhYlwK26cSyxBmnJMEOir-6-cdetfxRlcu7eD2G7KAREWaUsJyozHaqkU8JNGqvbG54VEHqAM6lWqC4Ccnn9JVJfq99eHZJHtoquBj_RXeVnJW8mUGMS4ZurUW4ktLfciIaibc_ZDiC1YXeOeiHFLAq4UI6ccYMd5Ulndv6JgyQi_MZnz1b6pqbIYtz19FJXZwxgkyjqN3NsqNhU1RPsI07F2Az_XLH8kAGrBCcMe0bRz4h2ty5MLfvhm6-ccdHFB0KDagVMpO7-wM79IPw5gxfU_3qmb5vMXvnNB9BkNAFvfkNa3XYXlSaC3geLhQCzQ=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 60,
+        "promptTokenCount": 4651,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4651
+          }
+        ],
+        "thoughtsTokenCount": 147,
+        "totalTokenCount": 4858
+      },
+      "invocationId": "e-a5272ebd-7aa5-4f6a-8ba3-a6fe1b107a96",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {
+          "request_count": 7
+        },
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "longRunningToolIds": [],
+      "id": "ffa2307c-d040-492a-89b1-86b6fff36c21",
+      "timestamp": 1764533018.106545
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "adk-e7b9010a-dfef-421d-a7f9-8ffd4f2eca6e",
+              "name": "modify_cart",
+              "response": {
+                "status": "success",
+                "message": "Cart updated successfully.",
+                "items_added": true,
+                "items_removed": true
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-a5272ebd-7aa5-4f6a-8ba3-a6fe1b107a96",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "92f1693d-eddc-40ad-b0df-ae6697e6757d",
+      "timestamp": 1764533021.700634
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "text": "Great! I've added \"Little Steps Daycare Program\" to your cart for $23 for 2 hours.\n\nWould you like to review your updated cart or do anything else?"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4519
+          }
+        ],
+        "cachedContentTokenCount": 4519,
+        "candidatesTokenCount": 39,
+        "promptTokenCount": 4748,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4748
+          }
+        ],
+        "totalTokenCount": 4787
+      },
+      "invocationId": "e-a5272ebd-7aa5-4f6a-8ba3-a6fe1b107a96",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {
+          "request_count": 8
+        },
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "72624e26-340c-4d23-942f-3ff70fa2be8d",
+      "timestamp": 1764533021.711621
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "yes review my updated cart"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-8056a15a-67cf-42f5-8dbd-c7069223df06",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "9cc03ca2-0da6-4e2f-9ca0-f0452b89c3ca",
+      "timestamp": 1764533060.424149
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "adk-f909350c-2919-41c9-ba1c-87645e4d6e84",
+              "args": {
+                "customer_id": "123"
+              },
+              "name": "access_cart_information"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4645
+          }
+        ],
+        "cachedContentTokenCount": 4645,
+        "candidatesTokenCount": 21,
+        "promptTokenCount": 4794,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4794
+          }
+        ],
+        "totalTokenCount": 4815
+      },
+      "invocationId": "e-8056a15a-67cf-42f5-8dbd-c7069223df06",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {
+          "request_count": 9
+        },
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "longRunningToolIds": [],
+      "id": "b9992d2f-451d-49c3-8505-479c87b2b1ae",
+      "timestamp": 1764533060.424149
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "adk-f909350c-2919-41c9-ba1c-87645e4d6e84",
+              "name": "access_cart_information",
+              "response": {
+                "items": [
+                  {
+                    "service_id": "cleaning-123",
+                    "name": "Housekeeping at home",
+                    "price": 26.9,
+                    "duration": 3
+                  },
+                  {
+                    "service_id": "child-456",
+                    "name": "In-home childcare",
+                    "price": 29,
+                    "duration": 2
+                  }
+                ],
+                "subtotal": 138.7
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-8056a15a-67cf-42f5-8dbd-c7069223df06",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "a7c3e579-a4e3-49f1-a90d-6345dae2ecc2",
+      "timestamp": 1764533063.212234
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "text": "Certainly! Here's what's currently in your cart:\n\n*   **Housekeeping at home** (service_id: cleaning-123) - 3 hours for $26.90\n*   **In-home childcare** (service_id: child-456) - 2 hours for $29.00\n\nIt looks like the \"Little Steps Daycare Program\" (childcare-101) was not successfully added. Would you like me to try adding it again?",
+            "thoughtSignature": "CpoNAXLI2nxu7XxBed99gNQmiiAYu7BXy9h0kwZOaARBlwmYCrXKu1gtjNENnmT4di-T_88LirAItnqfKvAF7bnnMqXv-rajCbdvwULxXPsPIQfjMpWRzDprOIaS6wXJlouS29HeNj5vopLZARls-lH6oYHoroOstsCWvez3v0n5fiPp3dkfylp2YBsZ0eJLZv8ZbkN5_Dhz7xt86taJu2jMEkL1XBunLtoyCKGR-lpJmasYDsV-FJnUc-2yw-nFYk2fQ4RhjVeZZ0Xv4Wdm3QsANend_kwtyLjUtRXpt8S7wFSvYMNUnnf7L-Mp8vmqduleLtaQ2bZ-sfHKpGvEgitWDH42LIRVOpNGMK68mJs6MOlK-y6xoI2j_5w_ME1mk0hJu4DRRFyDfq2uFRkfk79D_rIjlhCBdjCVXfZp2K8sMsc14SRs5R95dvdcQQwuPn1N08ep5nlDgmBjmGEYEbye5wzxvjmJHhy1DDkGZoCCIM7YzSyORUUU6cFNA66cuKk5lRid7FW2B8rLn0FzJmDNGag9dkSs6UE9gH1IcdjKYa6cUn3s2hSHhf7cJZaLRkSMSE6kT99c77h-gTBcr3KntObyeTZ3vv7Zmlu-sNkMebvWFTzjbo_R1mu37LnIGXXPcYcT1oG0goRVfV_mij-siLzkk1HeQQbLBXo-nYqWI7TgvIZ3Jrd4JDW_QO7xdOqdDebMdL90t3PV0y5aP_z1IP87V19GVCgfKCpQaG3lPyv2XTdMqAV-iE1KLA705lYTgHr82td9k-myrYsUoD-mlaC7rP11ZP6xrfVdBTo8-Ul8lnuHBVzolPnIUGEoqlJIvo0D3peTLQexY8oDOTsVzjWBMNNR7UsKmd2NIKZbKym2wlwDz6sXZU4yAobrrPujrnDnkaE6ZIL0jyuTjHti4JZVjx7MBuAAw938YtlqYk0QaxmO_zQxUeeW1V1UniJ8C4kITOCITMf-hlcdLu0J8UAIibPH7_qkwTNhy_BxW6qiYrbG9DvfZlyt2cMx8gUg28zbYzXECmfKuxIbMgIZ0K2qVHmGhUYUhSkdFPDixg82nv9oWeD5Vli3hZ7mthnxEjWJ3lr1nroLHuh72ZwVVx1f1OZ61RtN6lhUjhaUBI3Sqn9bCvdWtoeyM-HsqX2Bvk9EuJgbaXvUeNaUklcjck45qoZ_3eeG_TIG7f98_6Uj2Ihp7X8jURnV6y17r7FhvthpVNDE4b4X3sIEaCYveuXxHAw8zUSrMhnjxjv4xp4jIWuK_KVgMJ1SsCNZmp8byQWfdQHQwNINZxFTGFEtb5oURYO8oKUblibt7c9ckZ5S64WbAd7EojDrnmffRqhb7y_2iuHTPY4z2m1w9wOAbo2CJn2Rcp-XiI9r0ATpbbuTXh8WSpN21-zHqJn782qr6AVTbQ25U4z265GJqzkuiV-GxLhspxO2v0LqNqx8dtjGvYUImqN-BGUdNhmG32geP3Ne_aNEEdgz_WRXDsFqqhcKfXbntSuvEK2ibxXxnuTBp2vWSVrz3eHUDGqzCG9PL96i7k9NgbeaeD5qKyRMaf4Lhx-7aUpOxFSmWK_W_pEzdHO8f6T7tqyByaOnEynwggkxji-ueRQ6__GqYw5HP3ExHg-bq0c9aa2uWubMQ0cuFq2N83NZjfmPgPfpENNtc-COsOIFJkuFJRLCYRjcvLpQkBvu5Lt7TrAcYOA1f9wY4pgdObMkLvvoA6VvnVjCsNrF5SpVHLtiBr8HhSUIn_d4cDqCMOuX8zeqFT94EjEWfqIFsYPyb7Azxido9dp6vqvydnsXnBw-Mxs7cEd3da9Wh5LTl948yAaeiedGwiEwIMPdZhaQp-mdYokCQ3gUX3FSjHx8RGgwH12P_SsVfshoqOtNxfLGPSuDs_n7PHvC5kva5OnwfS_or7yqiJam3ooOjAWTFiAUqOMO8_FYusAkal6sMZkH8nR-5v6LQPSaxHBJpt5bNihsNtTtlhQTv3aFjO-5UmU0T_W2T51qlggv0viiAk1cLha_1sa0w5ay4XlqQZrxxM1bwCt7YuNdowSI50l0Kcfp4b9QA_rp3yL-yDYMJ0iDSKuW5SENeLG9xIbXxZlZaT6XNYbMDXHM5lgWvOH9wCgWVY_g6EHbmDTLlfUh98Z4gxS_U1mlTY2GX8RtXukAutQFqM4-VPUlU9ueDc6HrL2rIsVe99ThSaMyKflq2W5ZbEXedu_vcaFTibIJYH1FhNZrI-VC7tZmxzt8fyzRfIcecg=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4645
+          }
+        ],
+        "cachedContentTokenCount": 4645,
+        "candidatesTokenCount": 110,
+        "promptTokenCount": 4911,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4911
+          }
+        ],
+        "thoughtsTokenCount": 406,
+        "totalTokenCount": 5427
+      },
+      "invocationId": "e-8056a15a-67cf-42f5-8dbd-c7069223df06",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {
+          "request_count": 10
+        },
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "1943516a-8a7d-4a02-9dcb-e6b6279c1491",
+      "timestamp": 1764533063.228149
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "yes"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-a7bda514-cb85-4f9f-99a4-dd2b1fff439e",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "e77b4594-df44-41d7-8602-ae9dc4d3ef1e",
+      "timestamp": 1764533088.483289
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "adk-246acd8f-ef73-46e6-8415-48dd599d7f5f",
+              "args": {
+                "customer_id": "123",
+                "items_to_add": [
+                  {
+                    "service_id": "childcare-101",
+                    "price": 23,
+                    "duration": 2
+                  }
+                ],
+                "items_to_remove": []
+              },
+              "name": "modify_cart"
+            },
+            "thoughtSignature": "CtMCAXLI2nxv7ZJWDdAaQ0l0KAeGamAj80RMjXtU49ZpmG07RSjyapBy7LbIOrHbwE0BRCxMb4a9zzDdyC222guFcPexYE3sWGgBI_AtLBMVcDX7dO4kMuohL6zoIjvgy73VFoMdGow9WvHyHsae7sb1WonT5W22uctGy_gpsNnCE7-STsqW68PbAzcTCxSNmsU3vXf41DahcqMdF9ARbCAC73GrgRXR5HbHumxBl4694qITKm7E8cPVprnwtM34elo98r1fMB9GsjBxmjXCiWuuo8kZwZ_qbZQcD6CeQQLKSpqr3NnCww_i0U20JKDmUOgc1RmV7AYEzFdUN0oKCmwQ44zGjbVgnwHUOE_SoIonqAnbeAqmiXDv0G-peIozNzpDqTbIeB2tjInbHYO3OE4IC7WVMq1AV6EqK4i3rSBK_Yvkgt21CSGUfDFnAS61BaDAZwm5"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4648
+          }
+        ],
+        "cachedContentTokenCount": 4648,
+        "candidatesTokenCount": 60,
+        "promptTokenCount": 5024,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5024
+          }
+        ],
+        "thoughtsTokenCount": 80,
+        "totalTokenCount": 5164
+      },
+      "invocationId": "e-a7bda514-cb85-4f9f-99a4-dd2b1fff439e",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {
+          "timer_start": 1764533088.4832897,
+          "request_count": 1
+        },
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "longRunningToolIds": [],
+      "id": "80837ed9-e7ea-48c6-b008-692457483a77",
+      "timestamp": 1764533088.483289
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "adk-246acd8f-ef73-46e6-8415-48dd599d7f5f",
+              "name": "modify_cart",
+              "response": {
+                "status": "success",
+                "message": "Cart updated successfully.",
+                "items_added": true,
+                "items_removed": true
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-a7bda514-cb85-4f9f-99a4-dd2b1fff439e",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "f1d5e73b-5a44-438e-8dca-4b89c838b0a6",
+      "timestamp": 1764533091.926042
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "text": "I've tried adding \"Little Steps Daycare Program\" to your cart again. Let's check your cart to confirm.\n"
+          },
+          {
+            "functionCall": {
+              "id": "adk-446d859d-1782-412a-8fb9-a66bbfb0bdfb",
+              "args": {
+                "customer_id": "123"
+              },
+              "name": "access_cart_information"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4579
+          }
+        ],
+        "cachedContentTokenCount": 4579,
+        "candidatesTokenCount": 48,
+        "promptTokenCount": 5121,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5121
+          }
+        ],
+        "totalTokenCount": 5169
+      },
+      "invocationId": "e-a7bda514-cb85-4f9f-99a4-dd2b1fff439e",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {
+          "request_count": 2
+        },
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "longRunningToolIds": [],
+      "id": "35c23730-a9e1-41e9-a3a3-8f466663804c",
+      "timestamp": 1764533091.949943
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "adk-446d859d-1782-412a-8fb9-a66bbfb0bdfb",
+              "name": "access_cart_information",
+              "response": {
+                "items": [
+                  {
+                    "service_id": "cleaning-123",
+                    "name": "Housekeeping at home",
+                    "price": 26.9,
+                    "duration": 3
+                  },
+                  {
+                    "service_id": "child-456",
+                    "name": "In-home childcare",
+                    "price": 29,
+                    "duration": 2
+                  }
+                ],
+                "subtotal": 138.7
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-a7bda514-cb85-4f9f-99a4-dd2b1fff439e",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "3244f647-934b-43e5-aa3e-3435125d0b00",
+      "timestamp": 1764533094.901891
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "text": "It seems like the cart information isn't updating correctly with the new item. I apologize for this inconvenience.\n\nFor now, would you like to proceed with the items already in your cart, or is there something else I can help you with regarding childcare services?"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4583
+          }
+        ],
+        "cachedContentTokenCount": 4583,
+        "candidatesTokenCount": 53,
+        "promptTokenCount": 5265,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5265
+          }
+        ],
+        "totalTokenCount": 5318
+      },
+      "invocationId": "e-a7bda514-cb85-4f9f-99a4-dd2b1fff439e",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {
+          "request_count": 3
+        },
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "db787984-33a7-4f26-9f8b-e7f7c6a08273",
+      "timestamp": 1764533094.912834
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "i want add new service"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-5f749544-aaa0-4006-9698-2090e6522f36",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "1b1d00d8-701d-43b0-8ed4-877c3d2b7486",
+      "timestamp": 1764533143.180343
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "text": "What new service would you like to add? Please tell me the name or service ID, along with the price and duration if you have that information.",
+            "thoughtSignature": "CtQBAXLI2nzraNBf2t-WkiivGVT2LF8wcuDaoeJHQH3gOVdsyv-lB4o1tUx6z1Z3mIQoEufFc8Fk2SA8esBsUX-tjrPT0lRGibB9uTGnYF4UjKBFlmiCYxnCsncOoUQtN9ci_-98JntHxhtrf5AKbZjTk0ni_2yE6IKT5t9JxBTEA5vglxNdODWAdNSLJaN4mkSqMMl48-0eJp7SMk69JCtbIlnx0sKx9UlrsYRbKPPMj0a866G2pFXTMuw8XUyq8bgW8HQi-oI3NKP1CU-23UqzQpef0f4="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4647
+          }
+        ],
+        "cachedContentTokenCount": 4647,
+        "candidatesTokenCount": 30,
+        "promptTokenCount": 5325,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5325
+          }
+        ],
+        "thoughtsTokenCount": 44,
+        "totalTokenCount": 5399
+      },
+      "invocationId": "e-5f749544-aaa0-4006-9698-2090e6522f36",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {
+          "request_count": 4
+        },
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "7176cf50-640f-460b-b4c7-3893c601bd69",
+      "timestamp": 1764533143.189934
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "massage"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-0c9a27ec-2f02-4a79-a569-d8e6190225a6",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "7c1d1129-165b-4704-828e-8ff1cb32aa03",
+      "timestamp": 1764533173.908154
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "adk-3ad4f2b6-3093-4cd6-bf28-88dcc7efbf82",
+              "args": {
+                "service_type": "massage",
+                "customer_id": "123"
+              },
+              "name": "get_service_recommendations"
+            },
+            "thoughtSignature": "CuYBAXLI2nzYkEwuwG9hTMCiZ4HA5iZxv1A9XZgmOMFDQSpCVQBJRhzRxjjLyxoQohbsFdpSWXpR1gVNqX9_Yjp_UDu6vWuHiHYzxgfnRT26SYJO3s36wBAj5hTKE2_VbYL3S24QWjZXs1Z2pXSYKRKUNUOG6UP5FftX9LUqb9--pFkwpdaSKd8WeVCgGfJcVEcP4D8OeJvf0t4bIXFjGRZ6n4GBUjBKPPYgR38VKl6GxsKYwDNtbFBFpJ7GnC3MRir78C4TQJ0zRI45ywhV_RdW1vEd6Wg2BNa9PErduAhkLQy5l-a_UG0="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4643
+          }
+        ],
+        "cachedContentTokenCount": 4643,
+        "candidatesTokenCount": 29,
+        "promptTokenCount": 5358,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5358
+          }
+        ],
+        "thoughtsTokenCount": 43,
+        "totalTokenCount": 5430
+      },
+      "invocationId": "e-0c9a27ec-2f02-4a79-a569-d8e6190225a6",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {
+          "request_count": 5
+        },
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "longRunningToolIds": [],
+      "id": "c6c8c6c9-6289-4441-bae1-f864e4035528",
+      "timestamp": 1764533173.924176
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "adk-3ad4f2b6-3093-4cd6-bf28-88dcc7efbf82",
+              "name": "get_service_recommendations",
+              "response": {
+                "recommendations": [
+                  {
+                    "service_id": "childcare-606",
+                    "name": "Montessori-Inspired Learning Care",
+                    "description": "Combines supervised childcare with Montessori-based educational activities to enhance independence, creativity, and early cognitive development."
+                  },
+                  {
+                    "service_id": "childcare-707",
+                    "name": "Emergency Drop-In Childcare Service",
+                    "description": "Provides safe, last-minute childcare for unexpected situations, with trained staff available on short notice throughout the day."
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-0c9a27ec-2f02-4a79-a569-d8e6190225a6",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "203c33eb-9639-4216-9476-d2561ff10a6a",
+      "timestamp": 1764533177.124495
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "text": "It looks like the `get_service_recommendations` tool returned childcare services when I searched for \"massage\". My apologies for that oversight.\n\nIt seems I don't have direct massage service recommendations available at this moment. However, I can still offer you the following childcare services:\n\n*   **Montessori-Inspired Learning Care (service_id: childcare-606):** Combines supervised childcare with Montessori-based educational activities.\n*   **Emergency Drop-In Childcare Service (service_id: childcare-707):** Provides safe, last-minute childcare for unexpected situations.\n\nWould you be interested in adding one of these, or perhaps there's another service you had in mind?"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4611
+          }
+        ],
+        "cachedContentTokenCount": 4611,
+        "candidatesTokenCount": 148,
+        "promptTokenCount": 5505,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5505
+          }
+        ],
+        "totalTokenCount": 5653
+      },
+      "invocationId": "e-0c9a27ec-2f02-4a79-a569-d8e6190225a6",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {
+          "request_count": 6
+        },
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "74a3770a-a2a9-441f-b993-551479bdb5e7",
+      "timestamp": 1764533177.140587
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "yes please finalize the order. no need for massage service, i will deal with that later"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-f8f3955d-5b19-4750-b391-845ed0b5243d",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "b44f04d2-d4e7-4abc-adae-29d02dc8226b",
+      "timestamp": 1764533369.89785
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "adk-c8c47386-778c-4a2a-9273-083096bc0be5",
+              "args": {
+                "customer_id": "123"
+              },
+              "name": "access_cart_information"
+            },
+            "thoughtSignature": "Cq4NAXLI2nx5A2uVf5vhElfWApBq2gnfI8BcbRx-TThqVuoufYVrk7EtC5iBwXQ1DCKYymlXOHZhHNOYsajwgWZGo6TTnE80OPF8nQ3mxAhbMh-AUtwYdbmd26wFyeGM_qErzTnomGgBQwcBstE66cSFcr_Fntadm4bfkot8C1D-IhbhJqfOi2wx0SgjQL6h_DOiBbaXZcW3_rVfJSs-94aU_NKA5SCiVeNj98mcWgZQe0Vou27q1BTKOwoG3PRRa_FtjhzrEAdUCAdmY9wTT1p8i5TV3ThdSsMFQc5XDo9S9nF74eeqKvXxjZw16MMaobgkpGJGt1mCKPaRddlxQoJ0henLJAHvWnnJxFdNMd3oxEgQtuu6VWtu0frGLolBeuplUE77jJQhkmeOn-l6866jNjgxA1Gi8-ghz-c0zoBolBCDFIGIYLlm-A_xXVcmJNW1Th4X_qiWuImA7EN0oIo4tB-Fg2wtsB7zy6z8dlHU-9_l2FyoXRBunqn3AhCBiV9REIs8mf4VgIZRO1tP_CdGvADiswWQl6jEN-DZnbNuKdQimBWNKK1xO-oo4djQadPXCdML8-6nW1AzvJG5U1EE0kPY9q1wGZfBuo8VwWAlDYUG3m7NqPOt_Hhz62IhvZBSmsDOWJ-gVSZUYzkHPO8OwG_mohcGI1raTCAIxE3N-kGZPpeiKSKWzgHiFvhkc4mxMYEpU1-VhGQgJLL6Z18ymjGr6CTbMGJ_JCCj1rlWuZzP8MOloSBO1b9dqZZ3DZu0NFiAHWI9LWuBI54OBfvFUQM53JvdSIWr0tQvevlEYUWWIUdq9qIJEZgEpHq3wgNDqdHLq1Dt_vjSlE0g5V4g2feH-LDUrxt_rhwHOkHua5bkdA6uJuPsErYI-s4HqUHfHuofyv-cUUu76myeppomKKy9wY3-dRbBY3Z_uCwB9ieskUcFKEhikZvJPK3CuqEbQIIB-S4HBEv8LGdQuUVp_u0eniwS7-6Q2-fczHIYM7rqxbppVlE0Br8gLfZRMtNxkU_4tZ591Iuv5AIbgrX9eL4mLzY--z_B6YJtjdhX6DLooqUA5-kekQyNKDDM9OYz9Lz3rTOhy3EDBDrUg8ZQh84KWNA5AUqdxrZ8NL0PPKC2jtAPJLhBYBHNgUTEIRN6o_vuwb-Te5qTAEtgMxWCiv9Gfa7QyBbJ4I_KdqSi1hsb2XTVMmzpanLYKteFDOftxuxPRyY390oTs-Sm8iJ-S9Mpg3ZAK3Z6aCiKD41WmvuAdlwj10knNNjskkJ_bKbKeojlUVO6ZZXDz9T2G_5cmQSO2MO8HsMkj-tNxKHe_qWFr9AZa6Fs_DgWo6fzDIBX34PPXWPVA0x8URCAGFXdEjv8W5xePJt5oeICTaAXSEG4QfOEQHNBysSgjtPfClFIeH5AgasplgMIldajfgxF2n2mEzA_LPdPXmiHHzdC8b1vHpT9g4U4a3NxNgCmrOMJJrjxttv4yTSeJm_3Zx5iVwOkDMrlY7PVFySEG2USbzd68v-cZINHESxlFAN1S-q452A6Y_0uWtJESiufO1VWSENad6uvOVQeMGW-drq2Rv6l6bA2yau7D71-ODoEBR1ERrWyoFPezKF5B3hUpodDylM1s6wyxf_K97nJeuOBrc7qlFG1OIST4-mzOECFCNtKnXvV1eBUDFXBfQe9zT8LckbhHdyMbwVmoME3kCXjDyC_Ch9Kjrn_40DByESYFVNNtTRhJ9I6JhQkGGvoKKOx777ZEoi115AGOWv7Kf-wp2jyf-9S3unx6BnEUAwsY3GwIWQi5yhKt0xOAfCagF_Ipll5hrtnODjWZcuvz5FYaTZuM9U_hhjIZ5lD4HKj8gXbx3v5qoLSkfQ0OEFpQsI_qmcvPrZv5R9M9a_eBE-zD5w9FZVb698tsF33fDvaJWG_jpSyNagMP3FUDJyaf9Gg0KpOJU50G2JKivJTLzgcf0D4jOOyaTMG8X0Ml8BxrLscs6vqLm188y_NOA4WquR7_5RoQhM-jfA65mKHq1seVRvoIcbmRqSRgPXWIEiovrY6-koy6CGjROaPWhmx_Ntt8B1qKeBZmPxldrDyTwWPZlo8cGz5oTsxpCl8_yG8q93o33Ml5MMleY8b6AF9IgPBOBcZWilcWjGZbUb9jGj3mjYDIUmBGyz_ApOp7pdo6FSf50IrPtFNXtv4GSvt54UVN-KBXAT3KPWOFQisfYKOxWjjGFGMzj5USXW4fYkr4T1Y_fWiMK4Mfw34XVB0p04W3SeWgidwWbKqRBWAUa-Z"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 21,
+        "promptTokenCount": 5673,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5673
+          }
+        ],
+        "thoughtsTokenCount": 383,
+        "totalTokenCount": 6077
+      },
+      "invocationId": "e-f8f3955d-5b19-4750-b391-845ed0b5243d",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {
+          "request_count": 7
+        },
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "longRunningToolIds": [],
+      "id": "b8cd7167-bf98-425c-825a-76c725d9a855",
+      "timestamp": 1764533369.89785
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "adk-c8c47386-778c-4a2a-9273-083096bc0be5",
+              "name": "access_cart_information",
+              "response": {
+                "items": [
+                  {
+                    "service_id": "cleaning-123",
+                    "name": "Housekeeping at home",
+                    "price": 26.9,
+                    "duration": 3
+                  },
+                  {
+                    "service_id": "child-456",
+                    "name": "In-home childcare",
+                    "price": 29,
+                    "duration": 2
+                  }
+                ],
+                "subtotal": 138.7
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-f8f3955d-5b19-4750-b391-845ed0b5243d",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "0073bc6d-3114-4f18-adeb-5561bf3e5feb",
+      "timestamp": 1764533374.496403
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "text": "Okay, Satoshi. To finalize your order, your current cart includes:\n\n*   **Housekeeping at home** (service_id: cleaning-123) for 3 hours at $26.90\n*   **In-home childcare** (service_id: child-456) for 2 hours at $29.00\n\nYour subtotal is $138.70.\n\nPlease confirm if you would like to proceed with this order."
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5264
+          }
+        ],
+        "cachedContentTokenCount": 5264,
+        "candidatesTokenCount": 102,
+        "promptTokenCount": 5790,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5790
+          }
+        ],
+        "totalTokenCount": 5892
+      },
+      "invocationId": "e-f8f3955d-5b19-4750-b391-845ed0b5243d",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {
+          "request_count": 8
+        },
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "11495993-441b-411a-b006-134dd76a7b45",
+      "timestamp": 1764533374.505831
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "yes i confirm"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-d4a703b3-d87c-406d-bf75-dc413eb433ca",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "bf4eea7e-df84-4d0b-b414-32782bce24d5",
+      "timestamp": 1764533403.443833
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "text": "Great! To finalize your order, I need to schedule a date and time for the services. What date and time range would be convenient for you? For example, \"tomorrow morning\" or \"July 29th, between 9 AM and 12 PM\".",
+            "thoughtSignature": "CuUBAXLI2nzsHbMee_PZ4nftjYgmA5L1qj4djkgQJ74OEosv0zw54TteX0P4bspHbO7k6tqoGo-5Vn0d1PsuDMfkaUnGvDvsW2nxg2VbmziwzVia6XlChekhQYvBhN5XBcOmXlVJAXzmxze94wJk0w9asXtIS0SDrzneoWzbOC3bhs86aHOBomnEJ18krmnZDRApH_r3TxwjdHS2z4pzj8JTvwVoBXJgVU-Irsc4LbktH0HWaJ_84MUSZOmjJuMnnV2UjL-OYGrQpYtgPPZ4ohkbmjBWL_eo_eylfcr5or1dYsJP00478g=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5585
+          }
+        ],
+        "cachedContentTokenCount": 5585,
+        "candidatesTokenCount": 55,
+        "promptTokenCount": 5897,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5897
+          }
+        ],
+        "thoughtsTokenCount": 45,
+        "totalTokenCount": 5997
+      },
+      "invocationId": "e-d4a703b3-d87c-406d-bf75-dc413eb433ca",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {
+          "request_count": 9
+        },
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "a57e4980-2693-4dc6-9c38-31e855cf7eb7",
+      "timestamp": 1764533403.447858
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "July 29th, between 9 AM and 12 PM"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-a2042689-f048-4b1b-afe6-ae9f00ac0de9",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "8e4c632e-4b76-4dab-af5a-e6c92d109aef",
+      "timestamp": 1764533431.829505
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "adk-aaa5aacc-b463-4964-901f-95321865ce6d",
+              "args": {
+                "date": "2025-07-29"
+              },
+              "name": "get_available_service_times"
+            },
+            "thoughtSignature": "CpADAXLI2nyoGZpK_2VsJV-KahvoBjzXnaJOdBEon79HkzJ_GkLQOdZFCGkVcUsGDNdT8YedOQUCGp5k96uZi2NYSM8_fhDAPK4qYrya_91pI-ZjNqAMgBcdWVX8kL_PEBQ3-G83LViZaLHKAiKopExwgfdffhI16Ko6qbu3vW81JovretmuRkDyH_ngO32UlG9jXAIPhz_kiEiLwbYVqZsX9p_gveN1APSk8NVy1vyTqlEaTaZfCgngdwioqc3iWDrf6ww13CqGo2GVcTg8xPEnvz9zAEeReoAaSJRzVmqdxFEzd3G_-iyddmlchVJh0qrPo_PqI0g7bdDGfJOWP5JnZMBxpRWkgmlopF_PovfsqLvvTJjNgTP2Q3EC_v8VvGGBCGwaf8W48DzgVidcs0IPNyV0BAkc_uClOrGZ7dSV2VULusyB7Xwgti_1MGYKEjaaaFvXzwCvVAtKJp9pONXd5M2mRbAG177XMOkaaMDcWQ2c923yUZJ3I5H2rLAjZ7jdZ64sFi2dak67eJKhL1bFZg=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5584
+          }
+        ],
+        "cachedContentTokenCount": 5584,
+        "candidatesTokenCount": 28,
+        "promptTokenCount": 5969,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5969
+          }
+        ],
+        "thoughtsTokenCount": 82,
+        "totalTokenCount": 6079
+      },
+      "invocationId": "e-a2042689-f048-4b1b-afe6-ae9f00ac0de9",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {
+          "request_count": 10
+        },
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "longRunningToolIds": [],
+      "id": "bcb04c4d-7916-4aa8-a08f-3e04680258df",
+      "timestamp": 1764533431.829505
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "adk-aaa5aacc-b463-4964-901f-95321865ce6d",
+              "name": "get_available_service_times",
+              "response": {
+                "result": [
+                  "9-12",
+                  "13-16"
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-a2042689-f048-4b1b-afe6-ae9f00ac0de9",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "e0c25190-e669-438c-9dc0-623ca2e47163",
+      "timestamp": 1764533436.216397
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "text": "Great news, Satoshi! The time slot between 9 AM and 12 PM on July 29th, 2025, is available.\n\nI will now schedule the \"Housekeeping at home\" and \"In-home childcare\" services for you on that date and time.\n"
+          },
+          {
+            "functionCall": {
+              "id": "adk-963b593c-b4b1-4918-a95c-9414c3b45bf4",
+              "args": {
+                "details": "Housekeeping at home and In-home childcare",
+                "customer_id": "123",
+                "date": "2025-07-29",
+                "time_range": "9-12"
+              },
+              "name": "schedule_home_service"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5509
+          }
+        ],
+        "cachedContentTokenCount": 5509,
+        "candidatesTokenCount": 120,
+        "promptTokenCount": 6027,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 6027
+          }
+        ],
+        "totalTokenCount": 6147
+      },
+      "invocationId": "e-a2042689-f048-4b1b-afe6-ae9f00ac0de9",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {
+          "timer_start": 1764533436.2406971,
+          "request_count": 1
+        },
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "longRunningToolIds": [],
+      "id": "5c6ed6e5-c632-4331-9711-40268496983b",
+      "timestamp": 1764533436.240697
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "adk-963b593c-b4b1-4918-a95c-9414c3b45bf4",
+              "name": "schedule_home_service",
+              "response": {
+                "status": "success",
+                "appointment_id": "abb43fb9-1eea-47b0-a612-600a78019c03",
+                "date": "2025-07-29",
+                "time": "9-12",
+                "confirmation_time": "2025-07-29 9:00"
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-a2042689-f048-4b1b-afe6-ae9f00ac0de9",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "d1944ef1-f41f-4736-a8c6-7bf52900999f",
+      "timestamp": 1764533439.574716
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "text": "Your home services for \"Housekeeping at home\" and \"In-home childcare\" have been successfully scheduled for July 29th, 2025, between 9 AM and 12 PM. Your appointment ID is abb43fb9-1eea-47b0-a612-600a78019c03.\n\nIs there anything else I can assist you with today, Satoshi? Perhaps you'd like to update your Salesforce CRM with these appointment details or receive a discount QR code for being a loyal customer?"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5520
+          }
+        ],
+        "cachedContentTokenCount": 5520,
+        "candidatesTokenCount": 120,
+        "promptTokenCount": 6248,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 6248
+          }
+        ],
+        "totalTokenCount": 6368
+      },
+      "invocationId": "e-a2042689-f048-4b1b-afe6-ae9f00ac0de9",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {
+          "request_count": 2
+        },
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "c3232c78-a415-4303-9129-071714162f2b",
+      "timestamp": 1764533439.574716
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "receive a discount QR code for being a loyal customer"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-0b49300f-d243-42b1-ad0c-b66a6627dd38",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "baab1fde-0418-48be-8cda-ab6ffafae9b3",
+      "timestamp": 1764533469.260587
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "adk-fb7fc911-d054-48e3-8a90-d88389402db7",
+              "args": {
+                "customer_id": "123",
+                "discount_value": 10,
+                "expiration_days": 30,
+                "discount_type": "percentage"
+              },
+              "name": "generate_qr_code"
+            },
+            "thoughtSignature": "CvEFAXLI2nwZMPVMNGcuOoWJG7pZGdqClq6f7Qecq8v5T7tPQ_x37eJRjHRaFNM1TaoLClQlXAkIzbw1ThTZ_KW5SFnpAiFdvrmEJvuroX-Nh2qAQrF4_odEIPmnX3nIbNsVRlFV6BZNZTn-l_5BfvSQ5KupcY4eqU4OKFnuI2i22IaYFr-xsmldPIr83ykCRaAPx1hROfDP55RBmMkh1zwYjzyQJOUiQI5lC0cRwzOJSwC7n__t6iICt3sEbAnJpYDySH82cT00gmMUJEABclqZv4vdo7Ur8AdmVak0uum5SyiYB5nqe2oYPccMW_ZXDlUyqkhEh2nNrHyYtXzyoiUisSodR8GztfOyTSKFPItA1Deo7LDjokTE7y4dVqRBGDj7xUfs2RF8tqP6bjcd7JosReGN6HtroCT3O-XK0mJ0RGuf1w2I8ubx6dMXN0ejDEhCLTwWpDB60mYn9ZvNnYSGgv9R3pgLdNujutkdOOfukpQm3KFaeVb2dqyGXBaY9p1EIfD6NtzgptDjzSDwlcSd6IB6r3IxfGqLTXbji-ePsp5ehOCdICM6bSIWFKA6hXyrbseGmeFoj1_DpksagR0LZIP7VM9un1NJK0RWp-8F_Bo6987-EGkyImcb150JEmi6mZ7u3gASgEZXZQuoQtrKRitYt65UaSF2Xaxuu3zylugLugRxX2TFIwkX-O15aAO2KQ3AndkWi3470Q5qFitB8WtfwERsgjs3umwcyPPphdO149bwlr_ZlIgwwAqfYwdFOd5VVicjqfkETNA-YIbEhogy0LNOXsPu968rg_lL82mgDyDWTuZHfUi8645gW7Ey6XpZBN_tXJuh832nL53z44ZvI4JcineWjO8ru2oXgRdiZSB16A13cTyNB31srQi-ojnPZb5hn6u5a5ss7omPPL12p4ZMv3DDJgcyQzwikchyK3LvUEzkpnEboOpZXWPpLriZAMCsC3cFA8tJRINfNcX8RjrYMCLN2f-UzBvt2kk7CiIBcsjafCKAslY_OVbPQmTKuR32AegU4TvZ6MsOZ6oXZ3fP"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 5591
+          }
+        ],
+        "cachedContentTokenCount": 5591,
+        "candidatesTokenCount": 44,
+        "promptTokenCount": 6380,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 6380
+          }
+        ],
+        "thoughtsTokenCount": 197,
+        "totalTokenCount": 6621
+      },
+      "invocationId": "e-0b49300f-d243-42b1-ad0c-b66a6627dd38",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {
+          "request_count": 3
+        },
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "longRunningToolIds": [],
+      "id": "c2e60fb5-d50d-4ed7-9a56-b16b923b399d",
+      "timestamp": 1764533469.260587
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "adk-fb7fc911-d054-48e3-8a90-d88389402db7",
+              "name": "generate_qr_code",
+              "response": {
+                "status": "success",
+                "qr_code_data": "MOCK_QR_CODE_DATA",
+                "expiration_date": "2025-12-30"
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-0b49300f-d243-42b1-ad0c-b66a6627dd38",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "f81fe4b9-f678-46b9-bc51-e76b5dcead99",
+      "timestamp": 1764533473.885393
+    },
+    {
+      "modelVersion": "gemini-2.5-flash",
+      "content": {
+        "parts": [
+          {
+            "text": "Great! I've generated a 10% discount QR code for you, Satoshi, as a thank you for your loyalty. The QR code is \"MOCK_QR_CODE_DATA\" and it will expire on 2025-12-30.\n\nYou can use this for your next purchase! Is there anything else I can help you with today?"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 79,
+        "promptTokenCount": 6475,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 6475
+          }
+        ],
+        "totalTokenCount": 6554
+      },
+      "invocationId": "e-0b49300f-d243-42b1-ad0c-b66a6627dd38",
+      "author": "nexa_service_agent",
+      "actions": {
+        "stateDelta": {
+          "request_count": 4
+        },
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "dd9fe4b3-b2fb-44bd-9b10-12ff21b924f5",
+      "timestamp": 1764533473.892591
+    }
+  ],
+  "lastUpdateTime": 1764533473.892591
+}

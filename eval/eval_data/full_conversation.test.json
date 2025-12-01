@@ -1,0 +1,102 @@
+[
+  {
+    "query": "hi",
+    "expected_tool_use": [],
+    "reference": "Hi Satoshi! Welcome back to Hivora in-home services. I'm Nexa Pro, your AI assistant. How can I help you today?"
+  },
+  {
+    "query": "can you please tell me what i purchased before?",
+    "expected_tool_use": [
+      {
+        "tool_name": "access_cart_information",
+        "tool_input": {
+          "customer_id": "123"
+        }
+      }
+    ],
+    "reference": "Certainly! Here's a summary of your previous purchases: \n 2024-03-05: Montessori-Inspired Learning Care and Standard Home Cleaning \n 2024-07-12: Emergency Drop-In Childcare Service and Deep Cleaning & Sanitation \n 2024-01-20: Full Body Relaxation Massage and Deep Cleaning & Sanitation \n\n Is there anything specific you'd like to know about these purchases or something else I can help you with today?"
+  },
+  {
+    "query": "Ah oui ! Les enfants de la garderie périscolaire. Ils font leurs devoirs, mais certains semblent agités pendant leur temps libre. Auriez-vous des conseils pour les occuper ?",
+    "expected_tool_use": [
+      {
+        "tool_name": "send_care_instructions",
+        "tool_input": {
+          "customer_id": "123",
+          "service_type": "Montessori-Inspired Learning Care",
+          "delivery_method": "email"
+        }
+      }
+    ],
+    "reference": "Oh no, I'm sorry to hear the little ones have been a bit restless lately, Alex. Supporting children's well-being can sometimes be challenging, especially depending on their routines and needs. I can definitely send you some tips and activities specifically designed to help. Since your preference is email, would you like me to send them to alex.johnson@example.com?"
+  },
+  {
+    "query": "yes please",
+    "expected_tool_use": [
+      {
+        "tool_name": "send_care_instructions",
+        "tool_input": {
+          "customer_id": "123",
+          "delivery_method": "email",
+          "service_type": "childcare"
+        }
+      }
+    ],
+    "reference": "Great, Alex. I've just sent some tips and activity suggestions to your email address, alex.johnson@example.com. \n You should receive them shortly. \n These instructions cover common challenges with children's routines and best practices for supporting their well-being and engagement. \n Is there anything else I can help you with today? Perhaps you'd like some recommended resources or materials to help keep the children happy and focused?"
+  },
+  {
+    "query": "hm, whats currently in my cart?",
+    "expected_tool_use": [
+      {
+        "tool_name": "access_cart_information",
+        "tool_input": {
+          "customer_id": "123"
+        }
+      }
+    ],
+    "reference": "Let me check your current schedule and resources for you right now. Okay, Alex, I've reviewed what you have planned:\n\n1 x After-School Activity Kit (Service ID: childcare-202) \n1 x Storytime Book Set (Service ID: childcare-303) \nYour subtotal is $45.50. \n \n These are great general resources for keeping children engaged. Did you add these recently, perhaps thinking about supporting their learning or playtime? Depending on the children's needs or any specific challenges you're seeing, we might want to consider whether these are the best options or if you'd benefit from some more targeted materials or activities."
+  },
+  {
+    "query": "Will that activity kit be suitable for the children?",
+    "expected_tool_use": [],
+    "reference": "That's a good question, Alex. The After-School Activity Kit you have in your plan (childcare-202) is great for general engagement, but children, especially those who are struggling with focus or energy, often benefit from activities specifically designed for their needs or age group. These typically include a balanced mix of learning, physical play, and creative tasks that support overall development.\nLet me quickly check for some specific recommendations tailored to these children."
+  },
+  {
+    "query": "ok",
+    "expected_tool_use": [
+      {
+        "tool_name": "get_service_recommendations",
+        "tool_input": {
+          "service_type": "childcare",
+          "customer_id": "123"
+        }
+      }
+    ],
+    "reference": " Okay, Alex, I checked the recommendations for activities, and interestingly, the system does list the After-School Activity Kit (childcare-202) that's currently in your plan as suitable. It also recommended the Storytime Book Set (childcare-303), which you also have.\nSo, according to our system, the resources you've selected are considered appropriate for the children.\nHowever, since you mentioned that some of the children have been restless or disengaged, it might be worth reviewing the tips and activity suggestions I sent to see if they indicate specific developmental or engagement needs. Sometimes, more targeted activities—like fine motor skill exercises, mindfulness games, or age-specific learning kits—can give children the support they need in ways that general resources might not.\nFor now, the activity kit and book set are reasonable choices based on our recommendations. Would you like to keep them in your plan, or would you like me to see if we have more specialized resources available?"
+  },
+  {
+    "query": "no thats okey. lets check out now",
+    "expected_tool_use": [],
+    "reference": "Okay, Alex, you'd like to check out now. Let's quickly review your cart:\n 1 x After-School Activity Kit (Service ID: childcare-202)\n 1 x Storytime Book Set (Service ID: childcare-303) \n Your subtotal is $45.50 (plus any applicable taxes). \n Since I can't process payments directly, I can help you get ready for checkout at our online store or prepare the cart for pickup at your preferred. How would you like to proceed? \n Also, as a thank you for being a loyal customer, would you like me to generate a QR code for a 10% discount on your next purchase? It would be valid for 30 days."
+  },
+  {
+    "query": "yes for the 10%!",
+    "expected_tool_use": [
+      {
+        "tool_name": "generate_qr_code",
+        "tool_input": {
+          "customer_id": "123",
+          "discount_type": "percentage",
+          "expiration_days": 30,
+          "discount_value": 10
+        }
+      }
+    ],
+    "reference": "Great! I've generated a 10% discount QR code for you, valid for the next 30 days on an purchase. You should be able to access it through your account or email, keep an eye out for it! \n Now, regarding your current order with the After-School Activity Kit and Storytime Book Set (subtotal $45.50 + tax): Would you like to complete the purchase online."
+  },
+  {
+    "query": "nop thats all, thanks for the help",
+    "expected_tool_use": [],
+    "reference": "You're very welcome, Alex! I'm glad I could help today. \n Your After-School Activity Kit and Storytime Book Set are in your cart, ready for whenever you decide to check out online. Remember to check those activity care instructions I emailed you, And I hope the children stay happy and engaged! \n I'll also make a note in your profile about our conversation and the discount code we generated for you. \nThanks for choosing Hivora Home service. Have a great day and happy activity!"
+  }
+]
