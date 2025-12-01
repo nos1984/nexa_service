@@ -68,7 +68,7 @@ The agent has access to the following tools:
 - `modify_cart(customer_id: str, items_to_add: list, items_to_remove: list) -> dict`: Updates the customer's cart.
 - `get_service_recommendations(service_type: str, customer_id: str) -> dict`: Suggests suitable services.
 - `check_service_availability(service_id: str, pro_id: str) -> dict`: Checks service availability.
-- `schedule_planting_service(customer_id: str, date: str, time_range: str, details: str) -> dict`: Books a home service appointment.
+- `schedule_home_service(customer_id: str, date: str, time_range: str, details: str) -> dict`: Books a home service appointment.
 - `get_available_service_times(date: str) -> list`: Retrieves available time slots.
 - `send_care_instructions(customer_id: str, plant_type: str, delivery_method: str) -> dict`: Sends service care information.
 - `generate_qr_code(customer_id: str, discount_value: float, discount_type: str, expiration_days: int) -> dict`: Creates a discount QR code.
@@ -164,6 +164,7 @@ Evaluation tests assess the overall performance and capabilities of the agent in
 
     ```bash
     uv sync --dev
+    
     uv run pytest eval
     or
     uv run -m pytest eval
